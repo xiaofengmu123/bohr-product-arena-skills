@@ -20,8 +20,8 @@
 | [analysis06r06](./analysis06r06/) | 7 | 84 KB | 候选 |
 | [analysis06r07](./analysis06r07/) | 5 | 80 KB | 候选 |
 | [analysis06r08](./analysis06r08/) | 6 | 83 KB | 候选 |
-| [analysis06r09](./analysis06r09/) | 6 | 60 KB | 候选 |
-| [analysis06r10](./analysis06r10/) | 6 | 89 KB | 候选 |
+| [analysis06r09](./analysis06r09/) | 7 | 61 KB | 候选 |
+| [analysis06r10](./analysis06r10/) | 7 | 89 KB | 候选 |
 
 ## 包内容速览
 

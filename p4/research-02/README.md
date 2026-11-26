@@ -20,8 +20,8 @@
 | [research02r06](./research02r06/) | 6 | 48 KB | 候选 |
 | [research02r07](./research02r07/) | 6 | 49 KB | 候选 |
 | [research02r08](./research02r08/) | 6 | 56 KB | 候选 |
-| [research02r09](./research02r09/) | 4 | 35 KB | 候选 |
-| [research02r10](./research02r10/) | 6 | 54 KB | 候选 |
+| [research02r09](./research02r09/) | 5 | 35 KB | 候选 |
+| [research02r10](./research02r10/) | 7 | 54 KB | 候选 |
 
 ## 包内容速览
 

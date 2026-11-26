@@ -20,8 +20,8 @@
 | [review04r06](./review04r06/) | 7 | 63 KB | ✅ 提交作品 |
 | [review04r07](./review04r07/) | 6 | 70 KB | 候选 |
 | [review04r08](./review04r08/) | 6 | 61 KB | 候选 |
-| [review04r09](./review04r09/) | 5 | 60 KB | 候选 |
-| [review04r10](./review04r10/) | 6 | 56 KB | 候选 |
+| [review04r09](./review04r09/) | 6 | 60 KB | 候选 |
+| [review04r10](./review04r10/) | 7 | 56 KB | 候选 |
 
 ## 包内容速览
 

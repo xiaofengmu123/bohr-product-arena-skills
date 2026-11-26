@@ -20,8 +20,8 @@
 | [experiment01r06](./experiment01r06/) | 7 | 131 KB | ✅ 提交作品 |
 | [experiment01r07](./experiment01r07/) | 6 | 53 KB | 候选 |
 | [experiment01r08](./experiment01r08/) | 6 | 59 KB | 候选 |
-| [experiment01r09](./experiment01r09/) | 5 | 75 KB | 候选 |
-| [experiment01r10](./experiment01r10/) | 7 | 45 KB | 候选 |
+| [experiment01r09](./experiment01r09/) | 6 | 75 KB | 候选 |
+| [experiment01r10](./experiment01r10/) | 8 | 45 KB | 候选 |
 
 ## 包内容速览
 

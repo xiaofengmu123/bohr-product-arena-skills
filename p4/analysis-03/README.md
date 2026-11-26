@@ -20,8 +20,8 @@
 | [analysis03r06](./analysis03r06/) | 6 | 58 KB | 候选 |
 | [analysis03r07](./analysis03r07/) | 6 | 54 KB | 候选 |
 | [analysis03r08](./analysis03r08/) | 6 | 67 KB | 候选 |
-| [analysis03r09](./analysis03r09/) | 5 | 69 KB | 候选 |
-| [analysis03r10](./analysis03r10/) | 7 | 60 KB | 候选 |
+| [analysis03r09](./analysis03r09/) | 6 | 70 KB | 候选 |
+| [analysis03r10](./analysis03r10/) | 8 | 60 KB | 候选 |
 
 ## 包内容速览
 

@@ -20,8 +20,8 @@
 | [search03r06](./search03r06/) | 6 | 74 KB | 候选 |
 | [search03r07](./search03r07/) | 8 | 82 KB | 候选 |
 | [search03r08](./search03r08/) | 6 | 58 KB | 候选 |
-| [search03r09](./search03r09/) | 5 | 55 KB | 候选 |
-| [search03r10](./search03r10/) | 6 | 53 KB | 候选 |
+| [search03r09](./search03r09/) | 6 | 55 KB | 候选 |
+| [search03r10](./search03r10/) | 7 | 54 KB | 候选 |
 
 ## 包内容速览
 

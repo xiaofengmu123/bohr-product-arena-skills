@@ -19,8 +19,8 @@
 | [search09r05](./search09r05/) | 6 | 52 KB | 候选 |
 | [search09r06](./search09r06/) | 6 | 65 KB | 候选 |
 | [search09r07](./search09r07/) | 6 | 54 KB | 候选 |
-| [search09r08](./search09r08/) | 6 | 49 KB | 候选 |
-| [search09r09](./search09r09/) | 6 | 39 KB | 候选 |
+| [search09r08](./search09r08/) | 7 | 49 KB | 候选 |
+| [search09r09](./search09r09/) | 7 | 39 KB | 候选 |
 | [search09r10](./search09r10/) | 6 | 61 KB | 候选 |
 
 ## 包内容速览

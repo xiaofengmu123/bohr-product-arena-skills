@@ -20,8 +20,8 @@
 | [search05r06](./search05r06/) | 6 | 82 KB | 候选 |
 | [search05r07](./search05r07/) | 6 | 78 KB | 候选 |
 | [search05r08](./search05r08/) | 6 | 71 KB | 候选 |
-| [search05r09](./search05r09/) | 6 | 72 KB | 候选 |
-| [search05r10](./search05r10/) | 6 | 75 KB | 候选 |
+| [search05r09](./search05r09/) | 7 | 72 KB | 候选 |
+| [search05r10](./search05r10/) | 7 | 75 KB | 候选 |
 
 ## 包内容速览
 

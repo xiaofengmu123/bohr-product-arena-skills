@@ -16,8 +16,8 @@
 | [search07r02](./search07r02/) | 6 | 72 KB | 候选 |
 | [search07r03](./search07r03/) | 6 | 66 KB | 候选 |
 | [search07r04](./search07r04/) | 6 | 76 KB | 候选 |
-| [search07r05](./search07r05/) | 6 | 81 KB | 候选 |
-| [search07r06](./search07r06/) | 6 | 88 KB | 候选 |
+| [search07r05](./search07r05/) | 7 | 81 KB | 候选 |
+| [search07r06](./search07r06/) | 7 | 88 KB | 候选 |
 | [search07r07](./search07r07/) | 8 | 61 KB | ✅ 提交作品 |
 | [search07r09](./search07r09/) | 4 | 78 KB | 候选 |
 

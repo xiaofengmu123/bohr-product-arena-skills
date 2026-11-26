@@ -20,8 +20,8 @@
 | [review05r06](./review05r06/) | 6 | 56 KB | 候选 |
 | [review05r07](./review05r07/) | 6 | 54 KB | 候选 |
 | [review05r08](./review05r08/) | 6 | 53 KB | 候选 |
-| [review05r09](./review05r09/) | 5 | 50 KB | 候选 |
-| [review05r10](./review05r10/) | 6 | 63 KB | 候选 |
+| [review05r09](./review05r09/) | 6 | 51 KB | 候选 |
+| [review05r10](./review05r10/) | 7 | 63 KB | 候选 |
 
 ## 包内容速览
 

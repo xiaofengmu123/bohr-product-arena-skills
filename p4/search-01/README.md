@@ -21,7 +21,7 @@
 | [search01r07](./search01r07/) | 6 | 71 KB | 候选 |
 | [search01r08](./search01r08/) | 6 | 63 KB | 候选 |
 | [search01r09](./search01r09/) | 5 | 50 KB | 候选 |
-| [search01r10](./search01r10/) | 6 | 57 KB | 候选 |
+| [search01r10](./search01r10/) | 7 | 57 KB | 候选 |
 
 ## 包内容速览
 

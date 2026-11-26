@@ -20,8 +20,8 @@
 | [writing03r06](./writing03r06/) | 8 | 45 KB | 候选 |
 | [writing03r07](./writing03r07/) | 7 | 50 KB | ✅ 提交作品 |
 | [writing03r08](./writing03r08/) | 6 | 39 KB | 候选 |
-| [writing03r09](./writing03r09/) | 4 | 24 KB | 候选 |
-| [writing03r10](./writing03r10/) | 6 | 39 KB | 候选 |
+| [writing03r09](./writing03r09/) | 5 | 24 KB | 候选 |
+| [writing03r10](./writing03r10/) | 7 | 39 KB | 候选 |
 
 ## 包内容速览
 

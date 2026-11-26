@@ -21,7 +21,7 @@
 | [research01r07](./research01r07/) | 6 | 55 KB | 候选 |
 | [research01r08](./research01r08/) | 5 | 47 KB | 候选 |
 | [research01r09](./research01r09/) | 5 | 34 KB | 候选 |
-| [research01r10](./research01r10/) | 6 | 58 KB | 候选 |
+| [research01r10](./research01r10/) | 7 | 58 KB | 候选 |
 
 ## 包内容速览
 

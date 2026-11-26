@@ -18,8 +18,8 @@
 | [experiment04r04](./experiment04r04/) | 6 | 74 KB | 候选 |
 | [experiment04r05](./experiment04r05/) | 6 | 85 KB | 候选 |
 | [experiment04r06](./experiment04r06/) | 6 | 85 KB | 候选 |
-| [experiment04r07](./experiment04r07/) | 6 | 83 KB | 候选 |
-| [experiment04r08](./experiment04r08/) | 6 | 77 KB | 候选 |
+| [experiment04r07](./experiment04r07/) | 7 | 83 KB | 候选 |
+| [experiment04r08](./experiment04r08/) | 7 | 77 KB | 候选 |
 | [experiment04r09](./experiment04r09/) | 6 | 65 KB | 候选 |
 | [experiment04r10](./experiment04r10/) | 8 | 82 KB | ✅ 提交作品 |
 

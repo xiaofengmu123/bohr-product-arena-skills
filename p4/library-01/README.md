@@ -20,8 +20,8 @@
 | [library01r06](./library01r06/) | 6 | 80 KB | 候选 |
 | [library01r07](./library01r07/) | 7 | 81 KB | ✅ 提交作品 |
 | [library01r08](./library01r08/) | 6 | 71 KB | 候选 |
-| [library01r09](./library01r09/) | 7 | 56 KB | 候选 |
-| [library01r10](./library01r10/) | 6 | 85 KB | 候选 |
+| [library01r09](./library01r09/) | 8 | 56 KB | 候选 |
+| [library01r10](./library01r10/) | 7 | 85 KB | 候选 |
 
 ## 包内容速览
 

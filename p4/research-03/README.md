@@ -19,8 +19,8 @@
 | [research03r05](./research03r05/) | 6 | 62 KB | 候选 |
 | [research03r06](./research03r06/) | 6 | 69 KB | 候选 |
 | [research03r07](./research03r07/) | 6 | 63 KB | 候选 |
-| [research03r08](./research03r08/) | 6 | 55 KB | 候选 |
-| [research03r09](./research03r09/) | 4 | 41 KB | 候选 |
+| [research03r08](./research03r08/) | 7 | 56 KB | 候选 |
+| [research03r09](./research03r09/) | 5 | 41 KB | 候选 |
 | [research03r10](./research03r10/) | 5 | 61 KB | 候选 |
 
 ## 包内容速览

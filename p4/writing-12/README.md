@@ -20,8 +20,8 @@
 | [writing12r06](./writing12r06/) | 6 | 65 KB | 候选 |
 | [writing12r07](./writing12r07/) | 6 | 61 KB | 候选 |
 | [writing12r08](./writing12r08/) | 8 | 46 KB | 候选 |
-| [writing12r09](./writing12r09/) | 5 | 40 KB | 候选 |
-| [writing12r10](./writing12r10/) | 7 | 62 KB | 候选 |
+| [writing12r09](./writing12r09/) | 6 | 40 KB | 候选 |
+| [writing12r10](./writing12r10/) | 8 | 62 KB | 候选 |
 
 ## 包内容速览
 

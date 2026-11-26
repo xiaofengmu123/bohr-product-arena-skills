@@ -20,8 +20,8 @@
 | [writing07r06](./writing07r06/) | 6 | 57 KB | 候选 |
 | [writing07r07](./writing07r07/) | 8 | 44 KB | 候选 |
 | [writing07r08](./writing07r08/) | 5 | 59 KB | 候选 |
-| [writing07r09](./writing07r09/) | 7 | 44 KB | 候选 |
-| [writing07r10](./writing07r10/) | 6 | 52 KB | 候选 |
+| [writing07r09](./writing07r09/) | 8 | 44 KB | 候选 |
+| [writing07r10](./writing07r10/) | 7 | 52 KB | 候选 |
 
 ## 包内容速览
 

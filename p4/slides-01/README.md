@@ -18,9 +18,9 @@
 | [slides01r04](./slides01r04/) | 6 | 45 KB | 候选 |
 | [slides01r05](./slides01r05/) | 7 | 49 KB | ✅ 提交作品 |
 | [slides01r06](./slides01r06/) | 6 | 59 KB | 候选 |
-| [slides01r07](./slides01r07/) | 6 | 57 KB | 候选 |
+| [slides01r07](./slides01r07/) | 7 | 57 KB | 候选 |
 | [slides01r08](./slides01r08/) | 6 | 54 KB | 候选 |
-| [slides01r09](./slides01r09/) | 5 | 58 KB | 候选 |
+| [slides01r09](./slides01r09/) | 6 | 58 KB | 候选 |
 | [slides01r10](./slides01r10/) | 6 | 59 KB | 候选 |
 
 ## 包内容速览

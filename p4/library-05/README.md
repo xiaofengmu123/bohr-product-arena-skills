@@ -20,8 +20,8 @@
 | [library05r06](./library05r06/) | 6 | 76 KB | 候选 |
 | [library05r07](./library05r07/) | 6 | 82 KB | 候选 |
 | [library05r08](./library05r08/) | 6 | 82 KB | 候选 |
-| [library05r09](./library05r09/) | 5 | 66 KB | 候选 |
-| [library05r10](./library05r10/) | 6 | 72 KB | 候选 |
+| [library05r09](./library05r09/) | 6 | 66 KB | 候选 |
+| [library05r10](./library05r10/) | 7 | 72 KB | 候选 |
 
 ## 包内容速览
 

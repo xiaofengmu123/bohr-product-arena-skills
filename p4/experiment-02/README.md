@@ -13,8 +13,8 @@
 | [experiment02r03](./experiment02r03/) | 6 | 136 KB | 候选 |
 | [experiment02r04](./experiment02r04/) | 6 | 47 KB | 候选 |
 | [experiment02r05](./experiment02r05/) | 6 | 54 KB | 候选 |
-| [experiment02r06](./experiment02r06/) | 6 | 181 KB | 候选 |
-| [experiment02r07](./experiment02r07/) | 6 | 114 KB | 候选 |
+| [experiment02r06](./experiment02r06/) | 7 | 181 KB | 候选 |
+| [experiment02r07](./experiment02r07/) | 7 | 114 KB | 候选 |
 | [experiment02r08](./experiment02r08/) | 7 | 89 KB | 候选 |
 | [experiment02r09](./experiment02r09/) | 6 | 53 KB | 候选 |
 | [experiment02r10](./experiment02r10/) | 6 | 60 KB | 候选 |

@@ -20,8 +20,8 @@
 | [experiment05r06](./experiment05r06/) | 6 | 66 KB | 候选 |
 | [experiment05r07](./experiment05r07/) | 6 | 57 KB | 候选 |
 | [experiment05r08](./experiment05r08/) | 6 | 62 KB | 候选 |
-| [experiment05r09](./experiment05r09/) | 5 | 52 KB | 候选 |
-| [experiment05r10](./experiment05r10/) | 6 | 58 KB | 候选 |
+| [experiment05r09](./experiment05r09/) | 6 | 52 KB | 候选 |
+| [experiment05r10](./experiment05r10/) | 7 | 58 KB | 候选 |
 
 ## 包内容速览
 

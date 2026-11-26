@@ -20,8 +20,8 @@
 | [writing09r06](./writing09r06/) | 7 | 47 KB | ✅ 提交作品 |
 | [writing09r07](./writing09r07/) | 5 | 56 KB | 候选 |
 | [writing09r08](./writing09r08/) | 8 | 44 KB | 候选 |
-| [writing09r09](./writing09r09/) | 4 | 30 KB | 候选 |
-| [writing09r10](./writing09r10/) | 6 | 46 KB | 候选 |
+| [writing09r09](./writing09r09/) | 5 | 30 KB | 候选 |
+| [writing09r10](./writing09r10/) | 7 | 46 KB | 候选 |
 
 ## 包内容速览
 

@@ -20,8 +20,8 @@
 | [research04r06](./research04r06/) | 6 | 74 KB | 候选 |
 | [research04r07](./research04r07/) | 5 | 61 KB | 候选 |
 | [research04r08](./research04r08/) | 6 | 67 KB | 候选 |
-| [research04r09](./research04r09/) | 5 | 47 KB | 候选 |
-| [research04r10](./research04r10/) | 6 | 67 KB | 候选 |
+| [research04r09](./research04r09/) | 6 | 47 KB | 候选 |
+| [research04r10](./research04r10/) | 7 | 67 KB | 候选 |
 
 ## 包内容速览
 

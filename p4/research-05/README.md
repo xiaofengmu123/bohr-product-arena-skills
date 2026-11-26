@@ -17,8 +17,8 @@
 | [research05r03](./research05r03/) | 6 | 59 KB | 候选 |
 | [research05r04](./research05r04/) | 7 | 51 KB | ✅ 提交作品 |
 | [research05r05](./research05r05/) | 6 | 46 KB | 候选 |
-| [research05r06](./research05r06/) | 6 | 61 KB | 候选 |
-| [research05r07](./research05r07/) | 6 | 50 KB | 候选 |
+| [research05r06](./research05r06/) | 7 | 61 KB | 候选 |
+| [research05r07](./research05r07/) | 7 | 50 KB | 候选 |
 | [research05r08](./research05r08/) | 5 | 50 KB | 候选 |
 | [research05r09](./research05r09/) | 5 | 35 KB | 候选 |
 | [research05r10](./research05r10/) | 6 | 56 KB | 候选 |

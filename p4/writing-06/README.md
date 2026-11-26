@@ -20,8 +20,8 @@
 | [writing06r06](./writing06r06/) | 5 | 46 KB | 候选 |
 | [writing06r07](./writing06r07/) | 6 | 48 KB | 候选 |
 | [writing06r08](./writing06r08/) | 6 | 55 KB | 候选 |
-| [writing06r09](./writing06r09/) | 5 | 33 KB | 候选 |
-| [writing06r10](./writing06r10/) | 6 | 44 KB | 候选 |
+| [writing06r09](./writing06r09/) | 6 | 33 KB | 候选 |
+| [writing06r10](./writing06r10/) | 7 | 44 KB | 候选 |
 
 ## 包内容速览
 

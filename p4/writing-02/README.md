@@ -20,8 +20,8 @@
 | [writing02r06](./writing02r06/) | 6 | 59 KB | 候选 |
 | [writing02r07](./writing02r07/) | 7 | 57 KB | 候选 |
 | [writing02r08](./writing02r08/) | 6 | 61 KB | 候选 |
-| [writing02r09](./writing02r09/) | 6 | 44 KB | 候选 |
-| [writing02r10](./writing02r10/) | 6 | 60 KB | 候选 |
+| [writing02r09](./writing02r09/) | 7 | 44 KB | 候选 |
+| [writing02r10](./writing02r10/) | 7 | 60 KB | 候选 |
 
 ## 包内容速览
 

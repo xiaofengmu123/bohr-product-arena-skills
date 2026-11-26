@@ -20,8 +20,8 @@
 | [writing04r06](./writing04r06/) | 6 | 79 KB | 候选 |
 | [writing04r07](./writing04r07/) | 6 | 54 KB | 候选 |
 | [writing04r08](./writing04r08/) | 6 | 58 KB | 候选 |
-| [writing04r09](./writing04r09/) | 5 | 53 KB | 候选 |
-| [writing04r10](./writing04r10/) | 6 | 65 KB | 候选 |
+| [writing04r09](./writing04r09/) | 6 | 53 KB | 候选 |
+| [writing04r10](./writing04r10/) | 7 | 65 KB | 候选 |
 
 ## 包内容速览
 

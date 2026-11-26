@@ -20,8 +20,8 @@
 | [review01r06](./review01r06/) | 6 | 77 KB | 候选 |
 | [review01r07](./review01r07/) | 6 | 72 KB | 候选 |
 | [review01r08](./review01r08/) | 6 | 68 KB | 候选 |
-| [review01r09](./review01r09/) | 5 | 53 KB | 候选 |
-| [review01r10](./review01r10/) | 6 | 59 KB | 候选 |
+| [review01r09](./review01r09/) | 6 | 53 KB | 候选 |
+| [review01r10](./review01r10/) | 7 | 59 KB | 候选 |
 
 ## 包内容速览
 

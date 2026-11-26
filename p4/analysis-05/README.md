@@ -20,8 +20,8 @@
 | [analysis05r06](./analysis05r06/) | 6 | 87 KB | 候选 |
 | [analysis05r07](./analysis05r07/) | 6 | 101 KB | 候选 |
 | [analysis05r08](./analysis05r08/) | 6 | 95 KB | 候选 |
-| [analysis05r09](./analysis05r09/) | 5 | 68 KB | 候选 |
-| [analysis05r10](./analysis05r10/) | 5 | 84 KB | 候选 |
+| [analysis05r09](./analysis05r09/) | 6 | 68 KB | 候选 |
+| [analysis05r10](./analysis05r10/) | 6 | 84 KB | 候选 |
 
 ## 包内容速览
 

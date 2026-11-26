@@ -20,8 +20,8 @@
 | [search10r06](./search10r06/) | 6 | 51 KB | 候选 |
 | [search10r07](./search10r07/) | 6 | 44 KB | 候选 |
 | [search10r08](./search10r08/) | 6 | 45 KB | 候选 |
-| [search10r09](./search10r09/) | 5 | 40 KB | 候选 |
-| [search10r10](./search10r10/) | 6 | 46 KB | 候选 |
+| [search10r09](./search10r09/) | 6 | 40 KB | 候选 |
+| [search10r10](./search10r10/) | 7 | 46 KB | 候选 |
 
 ## 包内容速览
 

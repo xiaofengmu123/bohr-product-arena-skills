@@ -20,8 +20,8 @@
 | [analysis04r06](./analysis04r06/) | 6 | 71 KB | 候选 |
 | [analysis04r07](./analysis04r07/) | 6 | 68 KB | 候选 |
 | [analysis04r08](./analysis04r08/) | 6 | 47 KB | 候选 |
-| [analysis04r09](./analysis04r09/) | 4 | 39 KB | 候选 |
-| [analysis04r10](./analysis04r10/) | 6 | 94 KB | 候选 |
+| [analysis04r09](./analysis04r09/) | 5 | 39 KB | 候选 |
+| [analysis04r10](./analysis04r10/) | 7 | 94 KB | 候选 |
 
 ## 包内容速览
 
