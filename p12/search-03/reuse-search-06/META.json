@@ -1,0 +1,11 @@
+{
+  "task": "search-03",
+  "track": "search",
+  "challengeId": "challenge-1e85736f",
+  "title": "最新文献发现与追踪",
+  "reusedFrom": "refine/search-06/search06r01",
+  "structureQuality": 82,
+  "files": 7,
+  "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/search-03/reuse-search-06",
+  "edition": "2026-12 December Challenge"
+}

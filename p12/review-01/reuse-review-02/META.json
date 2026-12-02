@@ -1,0 +1,11 @@
+{
+  "task": "review-01",
+  "track": "review",
+  "challengeId": "challenge-cbe96f01",
+  "title": "引用与事实核验",
+  "reusedFrom": "refine/review-02/review02r01",
+  "structureQuality": 82,
+  "files": 7,
+  "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/review-01/reuse-review-02",
+  "edition": "2026-12 December Challenge"
+}

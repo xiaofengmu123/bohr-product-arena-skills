@@ -1,0 +1,11 @@
+{
+  "task": "analysis-03",
+  "track": "analysis",
+  "challengeId": "challenge-9562cc8d",
+  "title": "科研数据可视化",
+  "reusedFrom": "refine/analysis-03/analysis03r01",
+  "structureQuality": 82,
+  "files": 7,
+  "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/analysis-03/reuse-analysis-03",
+  "edition": "2026-12 December Challenge"
+}

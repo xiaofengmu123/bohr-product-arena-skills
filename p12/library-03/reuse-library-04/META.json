@@ -1,0 +1,11 @@
+{
+  "task": "library-03",
+  "track": "library",
+  "challengeId": "challenge-80dd5ddc",
+  "title": "科研知识库问答",
+  "reusedFrom": "refine/library-04/library04r01",
+  "structureQuality": 82,
+  "files": 7,
+  "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/library-03/reuse-library-04",
+  "edition": "2026-12 December Challenge"
+}
