@@ -1,6 +1,6 @@
 # 12月赛（December Challenge, 2026-12-02 → 2027-01-01）
 
-本目录收录 12 月赛提交作品，共 **246 个包**、**57 题**。
+本目录收录 12 月赛提交作品，共 **255 个包**、**57 题**。
 
 ## search
 
@@ -96,7 +96,7 @@
 
 | 题目 | 标题 | 包 |
 |---|---|---|
-| [graphics-01](./graphics-01/) | 科研绘图·系列图的素材与风格统一 | graphics01r01, graphics01r02 |
+| [graphics-01](./graphics-01/) | 科研绘图·系列图的素材与风格统一 | graphics01r01, graphics01r02, graphics01r03, graphics01r04, graphics01r05, graphics01r06, graphics01r07, graphics01r08, graphics01r09, graphics01r10 |
 | [graphics-02](./graphics-02/) | 科研绘图·关系图的箭头校正与版面重排 | graphics02r01, graphics02r02, graphics02r03, graphics02r04, graphics02r05, graphics02r06, graphics02r07, graphics02r08, graphics02r09, graphics02r10 |
 | [graphics-03](./graphics-03/) | 科研绘图·局部修改与连续版本保护 | graphics03r01, graphics03r02, graphics03r03, graphics03r04, graphics03r05, graphics03r06, graphics03r07, graphics03r08, graphics03r09, graphics03r10 |
 | [graphics-04](./graphics-04/) | 科研绘图·文字修正与中英双语排版 | graphics04r01, graphics04r02, graphics04r03, graphics04r04, graphics04r05, graphics04r06, graphics04r07, graphics04r08, graphics04r09, graphics04r10 |
@@ -104,7 +104,7 @@
 | [graphics-06](./graphics-06/) | 科研绘图·电池充放电与循环性能作图 | graphics06r01, graphics06r02, graphics06r03, graphics06r04, graphics06r05, graphics06r06, graphics06r07, graphics06r08, graphics06r09, graphics06r10 |
 | [graphics-07](./graphics-07/) | 科研绘图·荧光显微组图与比例尺 | graphics07r01, graphics07r02, graphics07r03, graphics07r04, graphics07r05, graphics07r06, graphics07r07, graphics07r08, graphics07r09, graphics07r10 |
 | [graphics-08](./graphics-08/) | 科研绘图·生物实验样本计数与误差线 | graphics08r01, graphics08r02, graphics08r03, graphics08r04, graphics08r05, graphics08r06, graphics08r07, graphics08r08, graphics08r09, graphics08r10 |
-| [graphics-09](./graphics-09/) | 科研绘图·曲线图片的数据恢复与可编辑重绘 | graphics09r01, graphics09r02, graphics09r03, graphics09r04, graphics09r05, graphics09r06, graphics09r08, graphics09r09, graphics09r10 |
+| [graphics-09](./graphics-09/) | 科研绘图·曲线图片的数据恢复与可编辑重绘 | graphics09r01, graphics09r02, graphics09r03, graphics09r04, graphics09r05, graphics09r06, graphics09r07, graphics09r08, graphics09r09, graphics09r10 |
 | [graphics-10](./graphics-10/) | 科研绘图·规范导出与文件检查 | graphics10r01, graphics10r02, graphics10r03, graphics10r04, graphics10r05, graphics10r06, graphics10r07, graphics10r08, graphics10r09, graphics10r10 |
 
 ## plugins
