@@ -1,6 +1,6 @@
 # 12月赛（December Challenge, 2026-12-02 → 2027-01-01）
 
-本目录收录 12 月赛提交作品，共 **255 个包**、**57 题**。
+本目录收录 12 月赛提交作品，共 **335 个包**、**57 题**。
 
 ## search
 
@@ -17,11 +17,11 @@
 
 | 题目 | 标题 | 包 |
 |---|---|---|
-| [reading-01](./reading-01/) | 阅读01｜文献文档解析 | reuse-reading-01 |
+| [reading-01](./reading-01/) | 阅读01｜文献文档解析 | reuse-reading-01, reading01r01, reading01r02, reading01r03, reading01r04, reading01r05, reading01r06, reading01r07, reading01r08, reading01r09, reading01r10 |
 | [reading-03](./reading-03/) | 阅读03｜文献翻译 | reuse-reading-03 |
 | [reading-07](./reading-07/) | 文献数据清洗与标准化 | reuse-reading-12 |
-| [reading-08](./reading-08/) | 阅读14｜Nanopublication | reuse-reading-13 |
-| [reading-09](./reading-09/) | 阅读15｜文献知识图谱构建 | reuse-reading-14 |
+| [reading-08](./reading-08/) | 阅读14｜Nanopublication | reuse-reading-13, reading08r01, reading08r02, reading08r03, reading08r04, reading08r05, reading08r06, reading08r07, reading08r08, reading08r09, reading08r10 |
+| [reading-09](./reading-09/) | 阅读15｜文献知识图谱构建 | reuse-reading-14, reading09r01, reading09r02, reading09r03, reading09r04, reading09r05, reading09r06, reading09r07, reading09r08, reading09r09, reading09r10 |
 | [reading-02](./reading-02/) | 阅读02｜科研图表解析 | reading02r01, reading02r02, reading02r03, reading02r04, reading02r05, reading02r06, reading02r07, reading02r08, reading02r09, reading02r10 |
 | [reading-04](./reading-04/) | 多文档比较与整合 | reading04r01, reading04r02, reading04r03, reading04r04, reading04r05, reading04r06, reading04r07, reading04r08, reading04r09, reading04r10 |
 | [reading-05](./reading-05/) | 公式解析与数学推理 | reading05r01, reading05r02, reading05r03, reading05r04, reading05r05, reading05r06, reading05r07, reading05r08, reading05r09, reading05r10 |
@@ -31,7 +31,7 @@
 
 | 题目 | 标题 | 包 |
 |---|---|---|
-| [writing-01](./writing-01/) | 写作01｜学术论文写作 | reuse-writing-01 |
+| [writing-01](./writing-01/) | 写作01｜学术论文写作 | reuse-writing-01, writing01r01, writing01r02, writing01r03, writing01r04, writing01r05, writing01r06, writing01r07, writing01r08, writing01r09, writing01r10 |
 | [writing-02](./writing-02/) | 写作13｜LaTeX 写作与编译 | reuse-writing-12 |
 | [writing-03](./writing-03/) | 科研写作｜保真改写：AI 特征如何改得更好 | writing03r01, writing03r02, writing03r03, writing03r04, writing03r05, writing03r06, writing03r07, writing03r08, writing03r09, writing03r10 |
 | [writing-04](./writing-04/) | 科研写作｜语境判别：AI 特征是否构成编辑问题 | writing04r01, writing04r02, writing04r03, writing04r04, writing04r05, writing04r06, writing04r07, writing04r08, writing04r09, writing04r10 |
@@ -45,7 +45,7 @@
 | 题目 | 标题 | 包 |
 |---|---|---|
 | [library-01](./library-01/) | 科研资料库与文件管理 | reuse-library-01 |
-| [library-02](./library-02/) | 文献与资料自动分类 | reuse-library-03 |
+| [library-02](./library-02/) | 文献与资料自动分类 | reuse-library-03, library02r01, library02r02, library02r03, library02r04, library02r05, library02r06, library02r07, library02r08, library02r09, library02r10 |
 | [library-03](./library-03/) | 科研知识库问答 | reuse-library-04 |
 | [library-04](./library-04/) | 阅读批注与知识沉淀 | reuse-library-05 |
 
@@ -53,7 +53,7 @@
 
 | 题目 | 标题 | 包 |
 |---|---|---|
-| [research-01](./research-01/) | 深度研究 Agent | reuse-research-01 |
+| [research-01](./research-01/) | 深度研究 Agent | reuse-research-01, research01r01, research01r02, research01r03, research01r04, research01r05, research01r06, research01r07, research01r08, research01r09, research01r10 |
 | [research-02](./research-02/) | 系统性文献综述 | reuse-research-03 |
 | [research-03](./research-03/) | 研究前沿与趋势分析 | reuse-research-04 |
 | [research-04](./research-04/) | 科研选题与创新性评估 | reuse-research-05 |
@@ -79,9 +79,9 @@
 
 | 题目 | 标题 | 包 |
 |---|---|---|
-| [slides-01](./slides-01/) | 论文转学术 PPT | reuse-slides-01 |
+| [slides-01](./slides-01/) | 论文转学术 PPT | reuse-slides-01, slides01r01, slides01r02, slides01r03, slides01r04, slides01r05, slides01r06, slides01r07, slides01r08, slides01r09, slides01r10 |
 | [slides-02](./slides-02/) | 学术 PPT 生成与编辑 | reuse-slides-02 |
-| [slides-03](./slides-03/) | 学术 PPT 模板与格式适配 | reuse-slides-04 |
+| [slides-03](./slides-03/) | 学术 PPT 模板与格式适配 | reuse-slides-04, slides03r01, slides03r02, slides03r03, slides03r04, slides03r05, slides03r06, slides03r07, slides03r08, slides03r09, slides03r10 |
 
 ## experiment
 
