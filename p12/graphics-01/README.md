@@ -7,5 +7,5 @@
 
 | 包 | 来源 | 结构质量 | 文件数 | 链接 |
 |---|---|---|---|---|
-| graphics01r01 | p12 refine | 82 | 7 | [目录](https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/graphics-01/graphics01r01) |
-| graphics01r02 | p12 refine | 82 | 7 | [目录](https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/graphics-01/graphics01r02) |
+| graphics01r01 | p12 refine | 82 | 8 | [目录](https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/graphics-01/graphics01r01) |
+| graphics01r02 | p12 refine | 82 | 8 | [目录](https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/graphics-01/graphics01r02) |

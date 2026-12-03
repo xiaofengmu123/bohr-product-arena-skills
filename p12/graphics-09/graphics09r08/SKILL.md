@@ -1,0 +1,138 @@
+---
+name: curve-digitizer
+description: 从科研曲线图（位图/PDF）恢复曲线数据点（数字化），经「提取计划 plan.json → 结构图模型 figure_model.json」两级中间表示，生成可溯源、可编辑、可重绘的分层 SVG 与 CSV/JSON 数据文件，支持双 y 轴，导出 PNG/PDF，执行标定残差/覆盖/单调性复核，并生成把五大评分维度逐条映射到流程与自检项的 scorecard。适用：曲线图数据恢复、可编辑重绘、图数据抽取与复核；不用于统计拟合、海报美化或论文正文写作。
+version: 2.1.0
+---
+
+# 曲线图数据恢复与可编辑重绘（curve-digitizer）
+
+## 1. 角色与适用场景
+
+负责「曲线图片 → 数据点 → 可编辑重绘 → 合规导出」的完整链路。核心不是画一张好看的图，
+而是把图中的曲线**逐点恢复为可复核的数据**，并输出可编辑、可重绘的源文件。判定成功看
+三条可检验标准：① 每个数据点、标定锚点、图例项都能指回图中像素位置或材料逐字片段；
+② 数据坐标与像素锚点经双向映射校验一致（残差已量化、覆盖已核查）；③ 交付物同时含
+数据文件、可编辑 SVG 源文件与导出件，且改数据后可确定性重绘。
+
+不适用：统计拟合/方法选择、海报封面版式、艺术插画美化、论文正文与文献综述。
+
+## 2. 输入契约
+
+运行时原始输入固定为：
+
+- `/input/case.json`：案例标识、任务说明、材料文件路径、`output_contract`。
+- `/input/task.md`：题目总体要求与评分维度。
+
+材料文件（曲线图 PNG/JPEG、PDF、辅助数据表）由 case.json 指定路径，通常在 `/input/`
+下。**必须先读实际文件，禁止仅凭文件名或领域标签脑补基因名、浓度、时间点、单位。**
+PDF 无文本层时用 `pdftoppm` 栅格化，并如实标注识别来源。工作目录 `/app/work/`，最终
+产物写 `/app/output/`（含 result.json）。
+
+## 3. 输出契约
+
+必须产出 `/app/output/result.json`：含题目 `output_contract` 全部字段（缺值 `null`/`[]`，
+不改名不删未知键），并增补本包字段。核心结构：
+
+```json
+{
+  "case_id": "<缺失填 unknown>",
+  "status": "complete|partial|failed|insufficient_evidence|input_error",
+  "primary_outputs": [{"path": "figure.svg", "kind": "svg"}],
+  "editable_source_files": [{"path": "figure.svg", "kind": "svg", "layers": true, "editable_text": true}],
+  "export_files": [{"path": "figure.png", "format": "png", "status": "ok|failed", "reason": ""}],
+  "data_files": [{"path": "curves.csv", "kind": "csv"}, {"path": "curves.json", "kind": "json"}],
+  "intermediate_artifacts": [{"path": "plan.json"}, {"path": "figure_model.json"}, {"path": "scorecard.json"}],
+  "provenance": [{"element": "curve-c1-pt0", "kind": "point", "evidence_id": "ev_001", "source_ref": "figure.png", "mapping": "..."}],
+  "evidence_map": [{"id": "ev_001", "claim_kind": "point", "locator": {"pixel": [140, 812]}, "quote": "在像素 (140,812) 读得 ...", "status": "confirmed"}],
+  "sources": [], "uncertainty": [], "pending_human": [], "errors": [], "degradations": [],
+  "change_log": [{"time": "ISO8601", "action": "", "detail": ""}],
+  "runtime": {"started_at": "ISO8601", "case_keys": []},
+  "digitization": {"n_curves": 1, "n_points": 40, "axis_residuals": [], "coverage": []},
+  "scorecard": {"total_pass": 0, "total": 23, "dimensions": []}
+}
+```
+
+字段语义与中间表示 schema 见 `references/figure-model.md`，契约与评分维度对齐清单见
+`references/contract-checklist.md`。各数组为空时必须说明原因，不得静默省略。
+
+## 4. 评分维度对齐（本版核心变体）
+
+本包把题目评分维度逐条映射到「流程环节 → 自检项 → result.json 证据字段」，并由
+`python scripts/main.py scorecard` 对实际产物**真实求值**，写入 `scorecard.json` 与
+`result.json.scorecard`。五大维度为：实际效果(40)、使用增益(25)、创新增益(15)、
+可靠体验(10)、生态贡献(10)，共 23 个检查点。映射表见
+`references/contract-checklist.md` 第 3 节；每条检查点的 pass/fail 由产物状态计算，
+不靠口头声明。
+
+## 5. 执行流程与时间预算
+
+总预算 **900 秒、64 次模型请求**。分四阶段；**前 3 分钟内必须先落盘一版
+`result.json`（status=partial），之后只做增量改进。**
+
+| 阶段 | 时间 | 请求预算 | 输入 → 输出 |
+|-|-|-|-|
+| 0 骨架 | 0–3 min | ≤8 | case.json + task.md → result.json(partial) + /app/work |
+| 1 标定抽取 | 3–7 min | ≤20 | 实际图像 → plan.json + evidence_map.json + 标定锚点 |
+| 2 逐点建模 | 7–12 min | ≤20 | 图像读数 → figure_model.json → figure.svg → PNG/PDF → scorecard |
+| 3 复核收尾 | 12–15 min | ≤16 | 残差/覆盖复核 → 修复 → 终版 result.json(status) |
+
+具体步骤（脚本从 Skill 根目录用相对路径调用）：
+
+1. **落骨架**：`python scripts/main.py scaffold`。读取失败也要先写 partial 骨架。
+2. **发现材料**：`python scripts/main.py extract`，读图像宽高，写 `extraction_report.json`
+   与 `plan.json` 骨架。
+3. **写提取计划**：读实际图像，填 `plan.json`（轴标定计划、曲线/图例清单、双 y 轴），
+   写 `/app/work/evidence_map.json`（locator + 逐字 quote）。
+4. **初始化图模型**：`python scripts/main.py model --init`，再由 plan 逐点填
+   `figure_model.json`（标定锚点 + 数据坐标 + 像素锚点 + y_axis）。
+5. **生成源文件**：`python scripts/main.py render --model <model> --svg /app/output/figure.svg`。
+6. **导出与自检**：`python scripts/main.py export --svg ...`；
+   `python scripts/main.py scorecard --model ... --result ...`；
+   `python scripts/main.py validate --result /app/output/result.json --output-dir /app/output`。
+7. **合并收尾**：`python scripts/main.py merge --result ... --model ... --plan ...`，
+   写数据文件、复制中间产物、生成 scorecard、逐条过自检清单，修复残差/图例/越界不一致，置 status。
+
+## 6. 自检清单（逐条勾选，对应评分维度）
+
+**实际效果（40）**：走通「图→数据→重绘」；每轴 ≥2 标定锚点且方向正确；每条曲线 ≥2 点
+且每点有数据坐标与像素锚点；点落在标定范围内；图例与曲线同源对应；轴标题/单位/刻度齐全；
+残差已量化。
+
+**使用增益（25）**：改 figure_model.json 重跑 render 确定性重绘；SVG 分层可编辑文本；
+curves.csv/json 与模型同源；change_log 如实记录返工轮次。
+
+**创新增益（15）**：plan.json 先于逐点落盘；figure_model.json 为单一事实源；图元与证据
+互指可机器复核；残差/覆盖复核真实运行；scorecard 维度对齐自审真实求值。
+
+**可靠体验（10）**：按本文可独立出图；重复运行稳定；空输入/坏 JSON/缺软件如实标注不编造。
+
+**生态贡献（10）**：说明、依赖、边界齐全；中间表示 schema 与 scorecard 可复用；不预写正式答案。
+
+交付前运行 `python -B scripts/selftest.py`（退出码 0 为通过）。
+
+## 7. 降级与诚实标注
+
+- 缺 case.json/task.md → status=partial、case_id=unknown，uncertainty 说明。
+- 坏 JSON/坏编码 → 记录 errors/degradations，继续处理其余材料。
+- 缺 PDF 文本层 → pdftoppm 栅格化，sources 标「栅格化，需人工复核」。
+- 缺渲染器 → 保留 SVG，export_files 记 failed+reason，status=partial，不伪造 PNG/PDF。
+- 材料矛盾/缺失 → 写 uncertainty 或 pending_human；不确定的点标 `data_origin="derived"`，
+  绝不编造基因名/浓度/时间点/单位。
+- 所有 limitations 写入 uncertainty 与 change_log，不在 result.json 冒充完成；不伪造评测
+  分数与运行结果。
+
+## 8. 脚本
+
+从 Skill 根目录调用，全部只用 Python 标准库（外部渲染器经 subprocess 调用）：
+
+- `python scripts/main.py scaffold --input /input --out /app/output --work /app/work`
+- `python scripts/main.py extract --input /input --out /app/output --work /app/work`
+- `python scripts/main.py model [--init] --plan <plan.json> --model <model.json>`
+- `python scripts/main.py render --model <model.json> --svg <out.svg>`
+- `python scripts/main.py export --svg <in.svg> --out <dir> --work <dir>`
+- `python scripts/main.py scorecard --result <result.json> --model <model.json> --plan <plan.json>`
+- `python scripts/main.py validate --result <result.json> --model <model.json> --output-dir <dir>`
+- `python scripts/main.py merge --result <result.json> --model <model.json> --plan <plan.json>`
+- `python -B scripts/selftest.py`
+
+维护信息见 `references/figure-model.md` 与 `references/contract-checklist.md`。

@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""main.py — 保真改写 Skill 统一入口（纯标准库）。
+
+用法（在 Skill 根目录 /skills/weekly-skill 下用相对路径调用）：
+
+  python3 scripts/main.py init      --input /input --output /app/output --work /app/work
+  python3 scripts/main.py evidence  --draft /app/output/rewrites.md \\
+                                    --index /app/work/segment_index.json --work /app/work
+  python3 scripts/main.py check     --draft /app/output/rewrites.md \\
+                                    --index /app/work/segment_index.json \\
+                                    --result /app/output/result.json --work /app/work
+  python3 scripts/main.py merge     --result /app/output/result.json --work /app/work
+  python3 scripts/main.py selfcheck
+  python3 scripts/main.py --help
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+
+import rewrite_core as core  # noqa: E402
+
+
+def _p(obj):
+    print(json.dumps(obj, ensure_ascii=False, indent=2))
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(
+        prog="main.py",
+        description="保真改写 Skill：docx 骨架落盘 / 保护元素溯源校验 / 一致性检查 / 收口 / 自检",
+    )
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    p_init = sub.add_parser("init", help="前 3 分钟必做：解析 docx、落盘 result.json 骨架 + 段索引")
+    p_init.add_argument("--input", default="/input")
+    p_init.add_argument("--output", default="/app/output")
+    p_init.add_argument("--work", default="/app/work")
+
+    p_ev = sub.add_parser("evidence", help="校验六维保护元素（locator+逐字 quote+verdict）")
+    p_ev.add_argument("--draft", required=True)
+    p_ev.add_argument("--index", required=True)
+    p_ev.add_argument("--work", default="/app/work")
+
+    p_chk = sub.add_parser("check", help="E01–E08 齐全/编号/占位/引用一致性检查")
+    p_chk.add_argument("--draft", required=True)
+    p_chk.add_argument("--index", required=True)
+    p_chk.add_argument("--result", default=None)
+    p_chk.add_argument("--work", default="/app/work")
+
+    p_merge = sub.add_parser("merge", help="收口：回填 result.json 并升 status，生成 fidelity_map.json")
+    p_merge.add_argument("--result", required=True)
+    p_merge.add_argument("--work", default="/app/work")
+
+    sub.add_parser("selfcheck", help="最小夹具全流程自检，退出码 0 表示通过")
+
+    args = ap.parse_args(argv)
+
+    if args.cmd == "init":
+        _p(core.bootstrap(args.input, args.output, args.work))
+    elif args.cmd == "evidence":
+        _p(core.validate_evidence(args.draft, args.index, args.work))
+    elif args.cmd == "check":
+        _p(core.check_consistency(args.draft, args.index, args.work, result_path=args.result))
+    elif args.cmd == "merge":
+        _p(core.merge_reports(args.result, args.work))
+    elif args.cmd == "selfcheck":
+        rep = core.selfcheck()
+        _p(rep)
+        return 0 if rep.get("ok") else 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,6 +1,6 @@
 # 12月赛（December Challenge, 2026-12-02 → 2027-01-01）
 
-本目录收录 12 月赛提交作品，共 **38 个包**、**37 题**。
+本目录收录 12 月赛提交作品，共 **246 个包**、**57 题**。
 
 ## search
 
@@ -22,6 +22,10 @@
 | [reading-07](./reading-07/) | 文献数据清洗与标准化 | reuse-reading-12 |
 | [reading-08](./reading-08/) | 阅读14｜Nanopublication | reuse-reading-13 |
 | [reading-09](./reading-09/) | 阅读15｜文献知识图谱构建 | reuse-reading-14 |
+| [reading-02](./reading-02/) | 阅读02｜科研图表解析 | reading02r01, reading02r02, reading02r03, reading02r04, reading02r05, reading02r06, reading02r07, reading02r08, reading02r09, reading02r10 |
+| [reading-04](./reading-04/) | 多文档比较与整合 | reading04r01, reading04r02, reading04r03, reading04r04, reading04r05, reading04r06, reading04r07, reading04r08, reading04r09, reading04r10 |
+| [reading-05](./reading-05/) | 公式解析与数学推理 | reading05r01, reading05r02, reading05r03, reading05r04, reading05r05, reading05r06, reading05r07, reading05r08, reading05r09, reading05r10 |
+| [reading-06](./reading-06/) | 论文复现与方法验证 | reading06r01, reading06r02, reading06r03, reading06r04, reading06r05, reading06r06, reading06r07, reading06r08, reading06r09, reading06r10 |
 
 ## writing
 
@@ -29,6 +33,12 @@
 |---|---|---|
 | [writing-01](./writing-01/) | 写作01｜学术论文写作 | reuse-writing-01 |
 | [writing-02](./writing-02/) | 写作13｜LaTeX 写作与编译 | reuse-writing-12 |
+| [writing-03](./writing-03/) | 科研写作｜保真改写：AI 特征如何改得更好 | writing03r01, writing03r02, writing03r03, writing03r04, writing03r05, writing03r06, writing03r07, writing03r08, writing03r09, writing03r10 |
+| [writing-04](./writing-04/) | 科研写作｜语境判别：AI 特征是否构成编辑问题 | writing04r01, writing04r02, writing04r03, writing04r04, writing04r05, writing04r06, writing04r07, writing04r08, writing04r09, writing04r10 |
+| [writing-05](./writing-05/) | 科研写作｜讨论起草中的冗余防御性表达预防 | writing05r01, writing05r02, writing05r03, writing05r04, writing05r05, writing05r06, writing05r07, writing05r08, writing05r09, writing05r10 |
+| [writing-06](./writing-06/) | 科研写作·去除稿件中的冗余防御性表达 | writing06r01, writing06r02, writing06r03, writing06r04, writing06r05, writing06r06, writing06r07, writing06r08, writing06r09, writing06r10 |
+| [writing-07](./writing-07/) | 科研写作｜边界识别与任务切换 | writing07r01, writing07r02, writing07r03, writing07r04, writing07r05, writing07r06, writing07r07, writing07r08, writing07r09, writing07r10 |
+| [writing-08](./writing-08/) | 科研写作｜专业领域中英术语库建设 | writing08r01, writing08r02, writing08r03, writing08r04, writing08r05, writing08r06, writing08r07, writing08r08, writing08r09, writing08r10 |
 
 ## library
 
@@ -87,4 +97,19 @@
 | 题目 | 标题 | 包 |
 |---|---|---|
 | [graphics-01](./graphics-01/) | 科研绘图·系列图的素材与风格统一 | graphics01r01, graphics01r02 |
-| [graphics-02](./graphics-02/) | 科研绘图·关系图的箭头校正与版面重排 | graphics02r06 |
+| [graphics-02](./graphics-02/) | 科研绘图·关系图的箭头校正与版面重排 | graphics02r01, graphics02r02, graphics02r03, graphics02r04, graphics02r05, graphics02r06, graphics02r07, graphics02r08, graphics02r09, graphics02r10 |
+| [graphics-03](./graphics-03/) | 科研绘图·局部修改与连续版本保护 | graphics03r01, graphics03r02, graphics03r03, graphics03r04, graphics03r05, graphics03r06, graphics03r07, graphics03r08, graphics03r09, graphics03r10 |
+| [graphics-04](./graphics-04/) | 科研绘图·文字修正与中英双语排版 | graphics04r01, graphics04r02, graphics04r03, graphics04r04, graphics04r05, graphics04r06, graphics04r07, graphics04r08, graphics04r09, graphics04r10 |
+| [graphics-05](./graphics-05/) | 科研绘图·XRD 图稿自查与修复 | graphics05r01, graphics05r02, graphics05r03, graphics05r04, graphics05r05, graphics05r06, graphics05r07, graphics05r08, graphics05r09, graphics05r10 |
+| [graphics-06](./graphics-06/) | 科研绘图·电池充放电与循环性能作图 | graphics06r01, graphics06r02, graphics06r03, graphics06r04, graphics06r05, graphics06r06, graphics06r07, graphics06r08, graphics06r09, graphics06r10 |
+| [graphics-07](./graphics-07/) | 科研绘图·荧光显微组图与比例尺 | graphics07r01, graphics07r02, graphics07r03, graphics07r04, graphics07r05, graphics07r06, graphics07r07, graphics07r08, graphics07r09, graphics07r10 |
+| [graphics-08](./graphics-08/) | 科研绘图·生物实验样本计数与误差线 | graphics08r01, graphics08r02, graphics08r03, graphics08r04, graphics08r05, graphics08r06, graphics08r07, graphics08r08, graphics08r09, graphics08r10 |
+| [graphics-09](./graphics-09/) | 科研绘图·曲线图片的数据恢复与可编辑重绘 | graphics09r01, graphics09r02, graphics09r03, graphics09r04, graphics09r05, graphics09r06, graphics09r08, graphics09r09, graphics09r10 |
+| [graphics-10](./graphics-10/) | 科研绘图·规范导出与文件检查 | graphics10r01, graphics10r02, graphics10r03, graphics10r04, graphics10r05, graphics10r06, graphics10r07, graphics10r08, graphics10r09, graphics10r10 |
+
+## plugins
+
+| 题目 | 标题 | 包 |
+|---|---|---|
+| [plugins-01](./plugins-01/) | 科研协作插件：改进课题组共同完成研究的方式 | plugins01r01, plugins01r02, plugins01r03, plugins01r04, plugins01r05, plugins01r06, plugins01r07, plugins01r08, plugins01r09, plugins01r10 |
+| [plugins-02](./plugins-02/) | 个人科研插件：改进你自己的科研工作流程 | plugins02r01, plugins02r02, plugins02r03, plugins02r04, plugins02r05, plugins02r06, plugins02r07, plugins02r08, plugins02r09, plugins02r10 |
