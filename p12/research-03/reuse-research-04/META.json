@@ -3,9 +3,9 @@
   "track": "research",
   "challengeId": "challenge-073af7d3",
   "title": "研究前沿与趋势分析",
-  "reusedFrom": "refine/research-04/research04r01",
+  "source": "reuse p4:research-04",
   "structureQuality": 82,
-  "files": 7,
+  "files": 8,
   "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/research-03/reuse-research-04",
   "edition": "2026-12 December Challenge"
 }

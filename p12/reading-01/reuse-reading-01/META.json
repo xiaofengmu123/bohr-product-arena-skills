@@ -3,9 +3,9 @@
   "track": "reading",
   "challengeId": "product-arena-08-3027d350",
   "title": "阅读01｜文献文档解析",
-  "reusedFrom": "scix-p4/reading-01",
+  "source": "reuse p4:reading-01",
   "structureQuality": 77,
-  "files": 7,
+  "files": 8,
   "github_url": "https://github.com/xiaofengmu123/bohr-product-arena-skills/tree/main/p12/reading-01/reuse-reading-01",
   "edition": "2026-12 December Challenge"
 }
